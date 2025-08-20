@@ -1,0 +1,416 @@
+/* ----fontlinks starts----- */
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Adamina&family=Belleza&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+</style>
+
+
+/* ----fontlinks ends------- */
+/* root start------ */
+*{ 
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing:border-box ;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+
+} 
+img {
+    width: 100%;
+    max-width: 100%;
+    vertical-align: middle;
+
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+}
+:root{
+--ubuntu: "Ubuntu", sans-serif;
+--PrimaryColor:#42454A;
+--SecondaryColor:#38413B;
+
+}
+.common_head{
+    text-align: center;
+    
+}
+.common_head h2{
+ font-size: 55px;
+ font-weight: 700;
+ font-family: var(--ubuntu);
+ color: var(--PrimaryColor);
+}
+
+.common_head p{
+    font-size: 18px;
+    font-weight: 400 ;
+   font-family: var(--ubuntu);
+   color: var(--PrimaryColor);
+   margin-top:34px;
+}
+/* root ends------- */
+/* nav start------ */
+.main-menu{padding-top: 26px;
+    border-bottom: 1px solid #EAE8F3;
+}
+.main-menu img{
+    width: 70px;
+}
+.main-menu ul li a{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--ubuntu)!important;
+    color: #42454A !important;
+    gap: 77px;
+
+}
+.main-menu .singin-up{
+    gap: 25px;
+}
+.main-menu .singin-up a{
+    padding: 16px 26px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    border-radius: 4px;
+    color: var(--PrimaryColor);
+    font-size: 14px;
+    font-weight: 400;
+    margin-right: 25px;
+}
+.main-menu .singin-up a:nth-child(2){
+    padding: 16px 26px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    background-color: var(--PrimaryColor);
+    
+}
+
+
+
+
+/* nav ends------- */
+/* banner start------ */
+#banner{position: relative;}
+.banner_text{
+    margin-top: 84px;
+}
+h1 {
+  max-width: 586px;
+  font-size: 90px;
+  font-weight: 700;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid;
+  animation: type 1.5s steps(90) 1.5s 1 normal both, cursor 1s step-end infinite;
+  position: relative;
+  color: #42454A;
+  font-style: var(--ubuntu);
+
+}
+
+@keyframes type {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes cursor {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.banner_text h2{
+    color: var(--PrimaryColor);
+    font-weight: 300;
+    font-size: 90px;
+    font-style: var(--ubuntu);
+    max-width: 586px;
+}
+.banner_text .line{
+    max-width: 335px;
+    height: 4px;
+    background-color: var(--PrimaryColor);
+    margin-top: 93px;
+}
+.banner_text p{
+    font-size: 22px;
+    font-family: var(--ubuntu) ;
+    font-weight: 400;
+    max-width: 353px;
+    margin-top: 62px;
+}
+.banner-text-collm{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}  
+.banner-text-collm .cart {
+    gap: 21px;
+} 
+.banner-text-collm .cart img{
+    width: 58px;
+    height: 58px;
+
+}
+.banner-text-collm .cart a {
+    font-size: 20px;
+    font-weight: 500;
+    font-family:var(--ubuntu);
+    color:#17181A
+}
+.banner-text-collm p{
+    max-width: 87px;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: var(--ubuntu);
+
+}
+.banner-text-collm .cart_play_img{
+    width: 80px;
+    height: 80px;
+
+}
+.banner-image img{
+   max-width: 856px;
+    top: 31px;
+    right: 0;
+    position: absolute;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* /* ends---- */
+/* counter start----- */
+.counter_row{
+    display: flex;
+    gap: 59px;
+    padding-top: 209px;
+}
+.singelCounter{
+    width: 174px;
+    height: 137px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    background: #fff;
+
+    border-radius: 6px;
+ 
+    border: 1px solid #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.singelCounter h2 span{
+     font-size: 39px;
+    font-weight: 700;
+    font-family: var(--ubuntu);
+    color: var(--PrimaryColor);
+
+
+}
+.singelCounter h2 {
+    font-size: 18px;
+    font-weight: 700;
+    font-family: var(--ubuntu);
+    color: var(--PrimaryColor);
+
+}
+.singelCounter p{
+    font-size: 13px;
+    font-weight: 300;
+    font-family: var(--PrimaryColor);
+
+}
+/* counter ends------- */
+/* information start------ */
+#information{
+    padding-top: 207px;
+
+}
+.information_images img{
+    width: 1389px;
+    height: 850px;
+
+}
+
+/* information ends------- */
+#motor{
+    padding-top:142px;
+
+}
+.motor-img img{
+    padding-top: 56px;
+}
+
+
+/* motor start------ */
+
+/* motor ends------- */
+/* accessories start------ */
+#accessories{
+    padding-top: 292px;
+    position: relative;
+}
+.accessories_head h2{
+    font-family: var(--ubuntu);
+    font-weight: 700;
+    font-size: 50px;
+    color: var(--PrimaryColor); 
+    margin-top: 160px;
+
+}
+.singelitms{
+    margin-top: 33px;
+    
+}
+.singelitms .accsingelitmimg{
+    display: flex;
+    gap:18px;
+}
+.singelitms .accsingelitmimg img{
+    width: 49px;
+    margin-top: 29px;
+}
+.singelitms .accsingelitmimg p{
+    font-size: 20px;
+    font-family: var(--ubuntu);
+    font-weight: 400;
+    color: var(--PrimaryColor);
+    margin-top: 32px;
+   }
+   .accimage img{
+    width: 878px;
+    margin-top: -450px;
+    margin-left: 300px;
+   }
+   .shipping .shipping_head h2{
+    font-family: var(--ubuntu);
+    font-weight: 700;
+    font-size: 50px;
+    color: var(--PrimaryColor); 
+    margin-top: 160px;
+   }
+   .shipping_head{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+   }
+.shipping_image{
+    max-width: 779px;
+    position: absolute;
+    bottom: 100px;
+}
+.more{ 
+    width: 570px;
+    height: 94px;
+    border: 2px solid var(--PrimaryColor);
+    border-radius: 10px;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: var(--ubuntu);
+    color: var(--PrimaryColor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 74px;
+    margin-left: 350px;
+    margin-right: 300px;
+    margin-bottom: 0;
+
+}
+/* accessories ends------- */
+/*gallery start------ */
+#gallery{
+    padding-top: 127px;
+
+
+}
+.schooter_pic{
+    max-width: 633px;
+    margin-top: 309px;
+    margin-bottom: 55px;
+
+}
+.schooter_buttons a {
+    
+    width: 570px;
+    height: 94px;
+    border: 2px solid var(--PrimaryColor);
+    border-radius: 10px;
+    font-size: 30px;
+    font-weight: 700;
+    font-family: var(--ubuntu);
+    color: var(--PrimaryColor);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 27px;
+    
+}
+.imagespart2{
+    max-width:633px ;
+    margin-top: 112px;
+}
+.imagespart3{
+    max-width: 633px;
+    margin-top: 96px;
+
+}
+
+/* /* gallery ends------ */
+/* colours start------ */
+#colours{
+    padding-top: 128px;
+    padding-bottom: 50px;
+}
+.slider_singel_images{
+    margin-top: 152px;
+}
+.slider_singel_images .slider-nav{
+    margin-top: -300px;
+}
+
+
+/* /* colours ends------ */
+/* start------ */
+
+/* /* ends------ */
+/* start------ */
+
+/* /* ends------ */
+/* start------ */
+
+/* /* ends------ */
+/* start------ */
+
+/* /* ends------ */
+/* start------ */
+
+/* /* ends------ */
+/* start------ */
+
+/* /* ends------ */
+/* start------ */
+
+/* /* ends------ */
